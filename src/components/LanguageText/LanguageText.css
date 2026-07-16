@@ -1,0 +1,17 @@
+.language-text {
+  text-align: center;
+}
+
+.language-text__title {
+  margin: 0 0 14px;
+  font-size: clamp(32px, 6vw, 52px);
+  line-height: 1.15;
+  color: #a865dd;
+}
+
+.language-text__description {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #625a6b;
+}

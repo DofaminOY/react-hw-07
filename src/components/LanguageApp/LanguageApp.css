@@ -1,0 +1,35 @@
+.language-app {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 24px;
+  background:
+    radial-gradient(
+      circle at top,
+      #f2e4ff 0%,
+      transparent 45%
+    ),
+    #faf8fc;
+}
+
+.language-app__card {
+  width: min(650px, 100%);
+  padding: 54px 36px;
+  background-color: #ffffff;
+  border: 2px solid #ebd8fa;
+  border-radius: 26px;
+  box-shadow: 0 18px 45px rgba(71, 31, 94, 0.14);
+}
+
+.language-app__controls {
+  display: flex;
+  justify-content: center;
+  margin-top: 36px;
+}
+
+@media (max-width: 520px) {
+  .language-app__card {
+    padding: 38px 20px;
+  }
+}
